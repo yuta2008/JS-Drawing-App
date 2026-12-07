@@ -112,7 +112,7 @@ To design a web application to draw a smiley face using HTML5 Canvas and JavaScr
 
 ## OUTPUT
 
-![Canvas Studio Output](Ex7.png)
+![alt text](Ex7.jpg)
 
 ## RESULT
 
